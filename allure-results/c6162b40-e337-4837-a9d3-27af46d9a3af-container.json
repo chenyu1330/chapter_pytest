@@ -1,0 +1,1 @@
+{"uuid": "7f995d0f-1c50-44e1-b49e-b1ce46dd1e9c", "children": ["c071b902-3120-4a9e-913a-5430eb94118a"], "befores": [{"name": "temp_config_file", "status": "passed", "start": 1764080192364, "stop": 1764080192364}], "afters": [{"name": "temp_config_file::0", "status": "passed", "start": 1764080192364, "stop": 1764080192364}], "start": 1764080192364, "stop": 1764080192364}

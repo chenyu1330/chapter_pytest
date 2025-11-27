@@ -1,0 +1,48 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","0","test_login_story","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","登录失败 - 密码：wrongpass","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","test_4","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestStringUtils","test_string_utils","",""
+"","0","test_is_palindrome_param[not_palindrome]","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_string_utils","",""
+"","0","test_5","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestSafeInt","test_string_utils","",""
+"","0","test_a","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_example_fixture","",""
+"","0","test_divide_by_zero","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestMathUtils","test_math_utils","",""
+"","0","test_login_with_links","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","登录成功 - 正确用户名密码","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","test_2","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestStringUtils","test_string_utils","",""
+"","0","test_is_palindrome_param[basic]","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_string_utils","",""
+"","0","test_get_user","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_list_fixture","",""
+"","0","test_divide_normal","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestMathUtils","test_math_utils","",""
+"","0","test_is_palindrome_param[with_spaces_and_case]","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_string_utils","",""
+"","605","test_slow_case","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_slow_demo","",""
+"","0","test_min","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_list_fixture","",""
+"","0","test_login_with_steps","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","test_is_palindrome_param[single_char]","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_string_utils","",""
+"","0","test_1","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestStringUtils","test_string_utils","",""
+"
+前置条件：
+1. 用户已在系统中注册
+2. 浏览器已打开登录页面
+
+步骤：
+1. 输入正确用户名
+2. 输入正确密码
+3. 点击登录按钮
+
+预期：
+- 登录成功，跳转到首页
+","0","登录成功 - 正确用户名密码","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","登录失败 - 密码：123456","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","test_sum","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_list_fixture","",""
+"","0","test_3","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestStringUtils","test_string_utils","",""
+"","0","test_add_basic","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestMathUtils","test_math_utils","",""
+"","0","test_add_negative","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","TestMathUtils","test_math_utils","",""
+"","0","test_max","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_list_fixture","",""
+"","0","test_is_palindrome_param[empty_string]","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_string_utils","",""
+"","0","test_heavy_e2e_case","tests.api","Tue Nov 25 22:38:32 CST 2025","skipped","Tue Nov 25 22:38:32 CST 2025","","test_user_api","",""
+"","0","test_read_file","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_list_fixture","",""
+"","0","test_b","tests","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_example_fixture","",""
+"","0","test_env_fixture","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_env_demo","",""
+"","0","test_flaky_case","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_retry","",""
+"","0","test_with_tags","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","test_login_with_step_functions","tests.unit","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_allure_demo","",""
+"","0","test_something","tests.api","Tue Nov 25 22:38:32 CST 2025","passed","Tue Nov 25 22:38:32 CST 2025","","test_user_api","",""
